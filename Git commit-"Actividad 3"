@@ -1,0 +1,46 @@
+
+touch-preguntas-semana3.txt
+
+Pregunta 1 — Selección múltiple
+¿Qué es Git?
+
+A. Un sistema operativo.
+✅. Un sistema de control de versiones para registrar cambios en proyectos.
+C. Una red social para programadores.
+D. Un editor de texto.
+
+Pregunta 2 — Selección múltiple
+¿Cuál es la función principal de un repositorio?
+
+A. Guardar imágenes.
+✅. Registrar y organizar los archivos y cambios de un proyecto.
+C. Conectarse a internet.
+D. Ejecutar programas.
+
+Pregunta 3 — Selección múltiple
+¿Qué hace el comando git add .?
+
+A. Elimina archivos del proyecto.
+✅.Agrega archivos al área de preparación para registrar cambios.
+C. Crea una nueva carpeta.
+D. Cierra el repositorio.
+
+Pregunta 4 — Selección múltiple
+¿Qué hace el comando git commit?
+
+✅.Guarda un registro de cambios realizados en el proyecto.
+B. Borra el repositorio.
+C. Instala un programa.
+De . Abre un archivo.
+
+touch reflexion-seamana 3.txt
+
+Mantener un registro de cambios como herramientas como Git es fundamental por que
+por que nos permite saber que modificaciones se hicieron quien las realizo cuando y con que propósito 
+Git cordina los cambios ayuda a resolver conflictos y 
+asegura que todas las aportaciones se integren correctamente
+y cada versión del codigo queda guardada por lo que se evita
+la perdida de información si hay fallos en equipos o errores al editar archivos 
+y también la implementación de mejoras y la comprensión de codigos
+por parte de nuevos integrantes del equipo.
+
